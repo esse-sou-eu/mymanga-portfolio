@@ -268,6 +268,16 @@ html {
   text-align: center;
 }
 
+.section p a {
+  color: #ff2e63;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+
+.section p a:hover {
+  border-bottom: 2px solid #ff2e63;
+}
+
 h2 {
   margin-bottom: 30px;
 }
@@ -353,6 +363,13 @@ h2 {
   background: url("image/war-of-the-adults/card-570.webp") center/cover no-repeat;
 }
 
+.project-bg.hatori {
+  background: url("image/hatori-to-furuta/card-570.webp") center/cover no-repeat;
+}
+
+.project-bg.moshne {
+  background: url("image/moshne-project/card-570.webp") center/cover no-repeat;
+}
 /* ================= BANNER PROJETO ================= */
 
 .project-banner {
@@ -635,6 +652,30 @@ h2 {
 @media (max-width: 360px) {
   .project-bg.war {
     background: url("image/war-of-the-adults/card-360.webp") center/cover no-repeat;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-bg.hatori {
+    background: url("image/hatori-to-furuta/card-480.webp") center/cover no-repeat;
+  }
+}
+
+@media (max-width: 360px) {
+  .project-bg.hatori {
+    background: url("image/hatori-to-furuta/card-360.webp") center/cover no-repeat;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-bg.moshne {
+    background: url("image/moshne-project/card-480.webp") center/cover no-repeat;
+  }
+}
+
+@media (max-width: 360px) {
+  .project-bg.moshne {
+    background: url("image/moshne-project/card-360.webp") center/cover no-repeat;
   }
 }
 /* ================= GALERIA ================= */
